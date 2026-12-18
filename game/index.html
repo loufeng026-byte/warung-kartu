@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Warung Kartu — 72 Kartu, 12 Ronde, 6 Lawan Warung</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <canvas id="game" width="1280" height="720" aria-label="Warung Kartu: permainan kartu warung melawan enam pelanggan reguler"></canvas>
+  <noscript>Warung Kartu butuh JavaScript untuk buka. Aktifkan JavaScript, lalu muat ulang halaman ini.</noscript>
+</main>
+<script type="module">
+import { boot } from './src/game.js';
+import { runSelftest } from './src/selftest.js';
+boot();
+if (new URLSearchParams(location.search).has('selftest')) runSelftest();
+</script>
+</body>
+</html>

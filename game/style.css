@@ -1,0 +1,5 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #2b180a; min-height: 100vh; }
+main { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+canvas { width: min(100vw, calc(100vh * 16 / 9)); height: auto; display: block; touch-action: manipulation; }
+noscript { color: #ffe9b0; font-family: system-ui, sans-serif; padding: 2rem; }
